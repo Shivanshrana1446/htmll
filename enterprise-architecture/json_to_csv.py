@@ -2,6 +2,8 @@ import csv
 import json
 import sys
 
+import utils.transport
+import utils.session
 raw = sys.stdin.read()
 data = json.loads(raw)
 data.sort(key=lambda k: k["Name"])
